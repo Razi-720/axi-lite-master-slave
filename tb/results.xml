@@ -1,0 +1,24 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1761311735" />
+    <testcase name="test_basic_write_read" classname="test_axi_lite" file="/foss/designs/axi/tb/test_axi_lite.py" lineno="16" time="0.0239715576171875" sim_time_ns="430.001" ratio_time="17937.966604710375">
+      <failure message="Test failed with RANDOM_SEED=1761311735" />
+    </testcase>
+    <testcase name="test_multiple_registers" classname="test_axi_lite" file="/foss/designs/axi/tb/test_axi_lite.py" lineno="61" time="0.04574465751647949" sim_time_ns="1050.001" ratio_time="22953.521941261395">
+      <failure message="Test failed with RANDOM_SEED=1761311735" />
+    </testcase>
+    <testcase name="test_read_write_patterns" classname="test_axi_lite" file="/foss/designs/axi/tb/test_axi_lite.py" lineno="110" time="0.06840014457702637" sim_time_ns="1470.0010000000002" ratio_time="21491.197264131675">
+      <failure message="Test failed with RANDOM_SEED=1761311735" />
+    </testcase>
+    <testcase name="test_random_transactions" classname="test_axi_lite" file="/foss/designs/axi/tb/test_axi_lite.py" lineno="157" time="0.20384883880615234" sim_time_ns="4410.001" ratio_time="21633.68222172528">
+      <failure message="Test failed with RANDOM_SEED=1761311735" />
+    </testcase>
+    <testcase name="test_burst_operations" classname="test_axi_lite" file="/foss/designs/axi/tb/test_axi_lite.py" lineno="201" time="0.050597190856933594" sim_time_ns="1020.0009999999993" ratio_time="20159.241703439813">
+      <failure message="Test failed with RANDOM_SEED=1761311735" />
+    </testcase>
+    <testcase name="test_address_decode_error" classname="test_axi_lite" file="/foss/designs/axi/tb/test_axi_lite.py" lineno="250" time="0.030808687210083008" sim_time_ns="630.0010000000002" ratio_time="20448.810288606346" />
+    <testcase name="test_back_to_back_transactions" classname="test_axi_lite" file="/foss/designs/axi/tb/test_axi_lite.py" lineno="297" time="0.09785866737365723" sim_time_ns="2100.001" ratio_time="21459.529915541276">
+      <failure message="Test failed with RANDOM_SEED=1761311735" />
+    </testcase>
+  </testsuite>
+</testsuites>
